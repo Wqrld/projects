@@ -33,7 +33,7 @@ RUN apk upgrade --no-cache \
   && apk add bash 'zlib>=1.4-r0' --no-cache \
   && rm -rf /usr/local/lib/node_modules/npm /usr/local/bin/npm /usr/local/bin/npx
 
-USER node
+USER 1000:1000
 WORKDIR /app
 
 COPY --chown=node:node start.sh .
